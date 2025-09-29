@@ -1,0 +1,5 @@
+spring.application.name=tickets
+spring.datasource.url=jdbc:postgresql:localhost:5432/ticketdata
+spring.datasource.username=chetan
+spring.datasource.password=joshi
+
